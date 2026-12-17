@@ -1,0 +1,6 @@
+backend/config/local.php
+.env
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+node_modules/
+.DS_Store

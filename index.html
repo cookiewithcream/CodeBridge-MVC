@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>CodeBridge — Developer Community</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  >
+
+  <link href="assets/css/style.css?v=51" rel="stylesheet">
+
+
+</head>
+
+<body data-page="home">
+
+  <!-- Header -->
+  <div id="app-header"></div>
+
+  <!-- Main Layout -->
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <div id="app-sidebar"></div>
+
+    <!-- Main Content -->
+    <main class="main-column">
+
+      <!-- Hero Section -->
+      <section class="hero">
+
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <i class="bi bi-stars"></i>
+            YOUR SPACE TO BUILD & BELONG
+          </span>
+
+          <h1>
+            Connect. Ask.<br>
+            <span>Learn. Build together.</span>
+          </h1>
+
+          <p>
+            A developer community where ideas cross languages. Ask technical questions,
+            share what you know, and grow with developers in Arabic and English.
+          </p>
+
+          <div class="hero-actions">
+            <a href="ask.html" class="btn btn-accent">
+              Ask your first question
+              <i class="bi bi-arrow-up-right ms-2"></i>
+            </a>
+            <a href="#question-list" class="hero-secondary-link">
+              Explore discussions <i class="bi bi-arrow-down ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-code-card">
+            <div class="code-card-top"><span></span><span></span><span></span><b>codebridge.js</b></div>
+            <div class="code-lines">
+              <span><i>01</i> <em>const</em> community = {</span>
+              <span><i>02</i> &nbsp;learn: <strong>"together"</strong>,</span>
+              <span><i>03</i> &nbsp;share: <strong>true</strong>,</span>
+              <span><i>04</i> &nbsp;language: <strong>["AR", "EN"]</strong></span>
+              <span><i>05</i> };</span>
+              <span class="code-comment"><i>06</i> // build something great</span>
+            </div>
+            <div class="code-card-footer"><span class="live-dot"></span> COMMUNITY ONLINE <span>✦</span></div>
+          </div>
+          <div class="hero-float hero-float-top"><i class="bi bi-chat-square-text"></i> Ask freely</div>
+          <div class="hero-float hero-float-bottom"><i class="bi bi-people"></i> Grow together</div>
+        </div>
+
+      </section>
+
+      <!-- Questions Header -->
+      <div class="section-head">
+
+        <div>
+          <h2><span class="heading-mark"></span> Explore questions</h2>
+          <p>Find ideas, solutions, and conversations worth joining</p>
+        </div>
+
+        <div class="sort-tabs">
+
+          <button class="active" data-sort="trending">
+            Trending
+          </button>
+
+          <button data-sort="newest">
+            Newest
+          </button>
+
+          <button data-sort="unanswered">
+            Unanswered
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- Search Questions -->
+      <div class="question-search">
+
+        <div class="input-group">
+
+          <span class="input-group-text">
+            <i class="bi bi-search"></i>
+          </span>
+
+          <input
+            type="search"
+            id="question-search"
+            class="form-control"
+            placeholder="Search questions by title or content..."
+            autocomplete="off"
+            aria-label="Search questions"
+          >
+
+          <button
+            class="btn btn-outline-secondary"
+            type="button"
+            id="clear-search"
+          >
+            Clear
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- Language Filters -->
+      <div class="filter-pills">
+
+        <button class="active" data-language="all">
+          All languages
+        </button>
+
+        <button data-language="en">
+          English
+        </button>
+
+        <button data-language="ar">
+          العربية
+        </button>
+
+      </div>
+
+      <!-- Questions List -->
+      <div
+        id="question-list"
+        class="question-list"
+        aria-live="polite"
+      >
+
+        <div class="panel empty-state">
+          <span class="loading-pulse"></span> Loading community discussions...
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="right-column">
+
+      <!-- Popular Tags -->
+      <section class="panel">
+
+        <h3>
+          Popular tags
+
+          <a
+            class="float-end small text-decoration-none"
+            href="tags.html"
+          >
+            View all
+          </a>
+        </h3>
+
+        <div id="popular-tags">
+          <span class="loading-pulse"></span> Loading popular tags...
+        </div>
+
+      </section>
+
+      <!-- Community Statistics -->
+      <section class="panel">
+
+        <h3>Community pulse</h3>
+
+        <div class="stats-grid">
+
+          <div class="stat">
+            <strong id="stat-users">—</strong>
+            <span>Developers</span>
+          </div>
+
+          <div class="stat">
+            <strong id="stat-questions">—</strong>
+            <span>Questions</span>
+          </div>
+
+          <div class="stat">
+            <strong id="stat-answers">—</strong>
+            <span>Answers</span>
+          </div>
+
+        </div>
+
+      </section>
+
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <div id="app-footer"></div>
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="assets/js/config.js?v=3"></script>
+  <script src="assets/js/api.js?v=8"></script>
+  <script src="assets/js/ui.js?v=50"></script>
+  <script src="assets/js/app.js?v=40"></script>
+
+</body>
+</html>
