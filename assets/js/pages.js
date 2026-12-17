@@ -295,7 +295,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
                     if (result.profile_image) {
                         displayProfileImage(
-                            result.profile_image + "?t=" + Date.now()
+                            /^data:/.test(result.profile_image) ? result.profile_image : result.profile_image + "?t=" + Date.now()
                         );
                     }
 
